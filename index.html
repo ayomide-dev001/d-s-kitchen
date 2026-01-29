@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- GOOGLE-FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>D's Kitchen</title>
+    <link rel="stylesheet" href="CSS/D'KITCHEN.CSS" />
+  </head>
+
+  <body>
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+      <div class="loader-box">
+        <div class="spinner"></div>
+        <p>D's Kitchen...</p>
+      </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-wrap">
+        <div class="logo">D's Kitchen</div>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#story">About</a>
+          <a href="#specials">Specials</a>
+          <a href="#menu">Menu</a>
+          <a href="#reserve">Reserve</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="icon-btn" title="Search">🔍</button>
+          <button class="icon-btn" title="Cart">🛒</button>
+          <button class="hamburger" id="hamburger">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="overlay"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-left animate fade-up">
+          <h1>
+            We Only Serve <br />
+            <span class="accent"> Delicious</span><br />
+            Dishes
+          </h1>
+
+          <p class="hero-sub muted">
+            Fresh ingredients, premium taste, and unforgettable dining moments.
+          </p>
+
+          <div class="hero-buttons">
+            <button class="btn primary">Order Now</button>
+            <button class="btn outline" id="scrollToMenu">See Menu</button>
+          </div>
+        </div>
+
+        <div class="hero-right animate fade-left">
+          <div class="video-card">
+            <div class="play-btn" id="playVideo">▶</div>
+            <div class="video-text">
+              <h4>Watch Video</h4>
+              <p>
+                The only thing we're serious about is food. We will wait for
+                your order and satisfy you with quality dishes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote">
+      <div class="container quote-box animate fade-up">
+        <p class="quote-text">
+          “The discovery of a new dish does more for the happiness of mankind
+          than the discovery of a star.”
+        </p>
+        <p class="quote-author">— Anthelme Brillat-Savarin</p>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story" id="story">
+      <div class="container story-grid">
+        <div class="story-img animate fade-right">
+          <img
+            src="IMAGE/ambitious-studio-rick-barrett-L96VCwnuIbs-unsplash.jpg"
+            alt="Food Plate"
+          />
+        </div>
+
+        <div class="story-content animate fade-left">
+          <p class="section-tag">Our Story</p>
+          <h2>The Story</h2>
+          <p class="muted">
+            We craft every dish with love, passion, and the finest ingredients.
+            Experience premium taste with a warm atmosphere.
+          </p>
+
+          <div class="features">
+            <span>🍽 Birthdays</span>
+            <span>🏡 Home Delivery</span>
+            <span>🥗 Food Catering</span>
+            <span>💍 Wedding Ceremony</span>
+          </div>
+
+          <button class="btn outline">Learn More</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIALS -->
+    <section class="specials" id="specials">
+      <div class="container specials-grid">
+        <div class="specials-left animate fade-up">
+          <p class="section-tag">This Week</p>
+          <h2>Specials Menu</h2>
+
+          <ul class="menu-list">
+            <li><span>Coconut Rice & Chicken</span><span>#15,000</span></li>
+            <li><span>Jollof Rice & Chicken</span><span>#10,000</span></li>
+            <li><span>Chicken and Chips</span><span>#5,000</span></li>
+            <li><span>Pasta</span><span>#5,000</span></li>
+            <li><span>Tiger Nut Drink</span><span>#1,500</span></li>
+          </ul>
+        </div>
+
+        <div class="specials-right animate fade-left">
+          <div class="food-grid gallery">
+            <img
+              class="gallery-img"
+              src="IMAGE/andy-wang-Pf-bZQpCaMI-unsplash.jpg"
+              alt="Food 1"
+            />
+            <img
+              class="gallery-img"
+              src="IMAGE/r-eris-RhanTswYckA-unsplash.jpg"
+              alt="Food 2"
+            />
+            <img
+              class="gallery-img"
+              src="IMAGE/rashed-moslem-39UyuqDJngc-unsplash.jpg"
+              alt="Food 3"
+            />
+            <img
+              class="gallery-img"
+              src="IMAGE/ati-nabaut-Uiro__CkZMs-unsplash.jpg"
+              alt="Food 4"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU FILTER SECTION -->
+    <section class="menu" id="menu">
+      <div class="container">
+        <div class="menu-header animate fade-up">
+          <p class="section-tag">Our Menu</p>
+          <h2>Choose Your Best Dish</h2>
+          <p class="muted">
+            Filter dishes by category and explore our gallery.
+          </p>
+        </div>
+
+        <!-- FILTER BUTTONS -->
+        <div class="filter-buttons animate fade-up">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="starters">Starters</button>
+          <button class="filter-btn" data-filter="main">Main</button>
+          <button class="filter-btn" data-filter="dessert">Dessert</button>
+          <button class="filter-btn" data-filter="drinks">Drinks</button>
+        </div>
+
+        <!-- MENU ITEMS -->
+        <div class="menu-grid">
+          <div class="menu-card animate fade-up" data-category="starters">
+            <img
+              class="gallery-img"
+              src="IMAGE/Garlic Bread.jpg"
+              alt="Starter"
+            />
+            <div class="menu-info">
+              <h3>Garlic Bread</h3>
+              <p class="muted">Crispy & buttery with herbs</p>
+              <span class="price">#10,000</span>
+            </div>
+          </div>
+
+          <div class="menu-card animate fade-up" data-category="main">
+            <img
+              class="gallery-img"
+              src="IMAGE/cody-berg-SzKRbkjAMfQ-unsplash.jpg"
+              alt="Main Dish"
+            />
+            <div class="menu-info">
+              <h3>Creamy Pasta</h3>
+              <p class="muted">Rich sauce & fresh parmesan</p>
+              <span class="price">#15,000</span>
+            </div>
+          </div>
+
+          <div class="menu-card animate fade-up" data-category="dessert">
+            <img
+              class="gallery-img"
+              src="IMAGE/ikshana-productions-zRdn4LM18Og-unsplash.jpg"
+              alt="Dessert"
+            />
+            <div class="menu-info">
+              <h3>Chicken and Chips</h3>
+              <p class="muted">Juicy chicken with golden fries</p>
+              <span class="price">#30,000</span>
+            </div>
+          </div>
+
+          <div class="menu-card animate fade-up" data-category="drinks">
+            <img
+              class="gallery-img"
+              src="IMAGE/mae-mu-kbch-i63YTg-unsplash.jpg"
+              alt="Drink"
+            />
+            <div class="menu-info">
+              <h3>Fresh Mojito</h3>
+              <p class="muted">Mint, lime & sparkling soda</p>
+              <span class="price">#7,000</span>
+            </div>
+          </div>
+
+          <div class="menu-card animate fade-up" data-category="main">
+            <img
+              class="gallery-img"
+              src="IMAGE/kalindu-waranga-wXPnWr79d7k-unsplash.jpg"
+              alt="Seafood"
+            />
+            <div class="menu-info">
+              <h3>Spicy Shrimp</h3>
+              <p class="muted">Hot & delicious seafood plate</p>
+              <span class="price">#20,000</span>
+            </div>
+          </div>
+
+          <div class="menu-card animate fade-up" data-category="starters">
+            <img
+              class="gallery-img"
+              src="IMAGE/solo-seafood-y23-7sWGJKk-unsplash.jpg"
+              alt="Starter 2"
+            />
+            <div class="menu-info">
+              <h3>Grilled Skewers</h3>
+              <p class="muted">Juicy grilled meat sticks</p>
+              <span class="price">#25,000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEST QUALITY -->
+    <section class="quality" id="quality">
+      <div class="overlay"></div>
+      <div class="container quality-content animate fade-up">
+        <h2>Best Quality Foods</h2>
+        <p class="muted">
+          Fresh ingredients, professional chefs, and unforgettable flavors.
+        </p>
+        <button class="btn primary">Explore Menu</button>
+      </div>
+    </section>
+
+    <!-- RESERVE -->
+    <section class="reserve" id="reserve">
+      <div class="container reserve-grid">
+        <div class="animate fade-right">
+          <h2>Reserve A Table</h2>
+          <p class="muted">
+            Book your table now and enjoy premium dining experience.
+          </p>
+        </div>
+
+        <form class="reserve-form animate fade-left" id="reserveForm">
+          <input type="text" placeholder="Your Name" required />
+          <input type="tel" placeholder="Phone Number" required />
+          <input type="date" required />
+          <input type="time" required />
+          <button type="submit" class="btn primary">Book Now</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner animate fade-up">
+        <p>© 2026 D's Kitchen. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- VIDEO MODAL -->
+    <div class="modal" id="videoModal">
+      <div class="modal-content">
+        <button class="close-modal" id="closeModal">✖</button>
+
+        <div class="modal-video">
+          <iframe
+            id="ytFrame"
+            width="100%"
+            height="100%"
+            src=""
+            title="Restaurant Video"
+            frameborder="0"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+            "
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">✖</button>
+      <button class="lightbox-btn left" id="prevImg">‹</button>
+
+      <img id="lightboxImg" src="" alt="Preview" />
+
+      <button class="lightbox-btn right" id="nextImg">›</button>
+    </div>
+
+    <script src="javascript/D'SKITCHEN.JS"></script>
+  </body>
+</html>
