@@ -1,15 +1,4 @@
 // ===============================
-// LOADER
-// ===============================
-const loader = document.getElementById("loader");
-
-window.addEventListener("load", () => {
-  setTimeout(() => {
-    loader.style.display = "none";
-  }, 800); // smooth delay
-});
-
-// ===============================
 // MOBILE MENU
 // ===============================
 const hamburger = document.getElementById("hamburger");
@@ -48,29 +37,30 @@ scrollToMenu.addEventListener("click", () => {
 });
 
 // ===============================
-// VIDEO MODAL
+// VIDEO MODAL (LOCAL VIDEO)
 // ===============================
 const playVideo = document.getElementById("playVideo");
 const videoModal = document.getElementById("videoModal");
 const closeModal = document.getElementById("closeModal");
-const ytFrame = document.getElementById("ytFrame");
-
-const videoURL = "https://www.youtube.com/embed/4aZr5hZXP_s?autoplay=1";
+const myVideo = document.getElementById("myVideo");
 
 playVideo.addEventListener("click", () => {
   videoModal.classList.add("show");
-  ytFrame.src = videoURL;
+  myVideo.currentTime = 0;
+  myVideo.play();
 });
 
-closeModal.addEventListener("click", () => {
+function closeVideoModal() {
   videoModal.classList.remove("show");
-  ytFrame.src = "";
-});
+  myVideo.pause();
+  myVideo.currentTime = 0;
+}
+
+closeModal.addEventListener("click", closeVideoModal);
 
 videoModal.addEventListener("click", (e) => {
   if (e.target === videoModal) {
-    videoModal.classList.remove("show");
-    ytFrame.src = "";
+    closeVideoModal();
   }
 });
 
